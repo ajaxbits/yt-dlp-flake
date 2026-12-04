@@ -24,10 +24,10 @@
       },
       "idna": {
         "is_direct": false,
-        "sha256": "a7db850025b95ded1eae8a46181a1a6c56c92c96f0e2b005d9ff8dc0210cab44",
+        "sha256": "13c8b14853c5c336eaab526f3390817e9c8fcd8fa175abdd1a7480a5c94f99cb",
         "type": "url",
-        "url": "https://files.pythonhosted.org/packages/f5/08/8eea9d4b8302028f3abb2c0813953f7aec26d33b7a8960ed760e65ff29fa/idna-3.20.tar.gz",
-        "version": "3.20"
+        "url": "https://files.pythonhosted.org/packages/7b/f2/49de8a3ad60ecb57466235a74f9446cf644604ae187b9d8bde736ba95a62/idna-3.21.tar.gz",
+        "version": "3.21"
       },
       "mutagen": {
         "is_direct": false,
@@ -66,7 +66,7 @@
       },
       "yt-dlp": {
         "is_direct": true,
-        "sha256": "a06501a674eb2f7d3dde0ce5162f50523f0f8ba326252f50b4832fd054be6add",
+        "sha256": "f7a39a2f862fa8503220ec504d21ea46c0e660b6739143867803d40f0611057f",
         "type": "url",
         "url": "https://github.com/yt-dlp/yt-dlp/archive/master.tar.gz",
         "version": "2026.11.23"
