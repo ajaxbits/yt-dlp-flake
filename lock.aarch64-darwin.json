@@ -66,17 +66,17 @@
       },
       "yt-dlp": {
         "is_direct": true,
-        "sha256": "55ea06eff6188d967e3aa2ba799518ac89e0019d1b27d2b9e50467623ae463d0",
+        "sha256": "c8e208d8a905445b1aa0e2588f5cbe3087c4e0e40164e102508a5d78095d07df",
         "type": "url",
         "url": "https://github.com/yt-dlp/yt-dlp/archive/master.tar.gz",
-        "version": "2026.11.23"
+        "version": "2026.12.06"
       },
       "yt-dlp-ejs": {
         "is_direct": false,
-        "sha256": "d5fa1639f63b5c4af8d932495f60689d5370f1a095782c944f7f62a303eb104e",
+        "sha256": "2a2c83c142f2db31bb088bbd40eb29ea3cd4740d501d7d4d895a7d29f3582561",
         "type": "url",
-        "url": "https://files.pythonhosted.org/packages/d3/e6/cceb9530e8f4e5940f6f7822d90e9d94f1b85343329a16baaf47bbbb3de1/yt_dlp_ejs-0.8.0.tar.gz",
-        "version": "0.8.0"
+        "url": "https://files.pythonhosted.org/packages/27/96/c5f49d5956321b53527da3081dba59f09b9485916e03208a66456045b734/yt_dlp_ejs-0.9.0.tar.gz",
+        "version": "0.9.0"
       }
     },
     "targets": {
