@@ -52,10 +52,10 @@
       },
       "urllib3": {
         "is_direct": false,
-        "sha256": "63bf2ead4c879426ebf22ef2a781eeb4aa3b4ae798a0435506f8687fd5bb9b63",
+        "sha256": "e7d3300530d62cdca7358781619e2d9ec169098e948ec0a2c5bef45b652f6b95",
         "type": "url",
-        "url": "https://files.pythonhosted.org/packages/e3/05/b17359e1cefb4f909b5e40b1b90a496d987258916dbbf88e842c729f510e/urllib3-2.8.0.tar.gz",
-        "version": "2.8.0"
+        "url": "https://files.pythonhosted.org/packages/d4/a4/bbf89623456fed491a6620fb1983795ae40d3bdd29baa3816895f4047240/urllib3-2.8.1.tar.gz",
+        "version": "2.8.1"
       },
       "websockets": {
         "is_direct": false,
@@ -66,7 +66,7 @@
       },
       "yt-dlp": {
         "is_direct": true,
-        "sha256": "a5a29930fd44200b3f7b79badaed2edfecd81ccfe8b66b1be6591f446ac40990",
+        "sha256": "243777cd6d183697a81a9c96ec4a56619cb8522218bd6f120f6073fadf13b456",
         "type": "url",
         "url": "https://github.com/yt-dlp/yt-dlp/archive/master.tar.gz",
         "version": "2026.12.12"
