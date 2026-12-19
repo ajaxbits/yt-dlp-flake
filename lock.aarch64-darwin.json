@@ -66,7 +66,7 @@
       },
       "yt-dlp": {
         "is_direct": true,
-        "sha256": "243777cd6d183697a81a9c96ec4a56619cb8522218bd6f120f6073fadf13b456",
+        "sha256": "f44c1ff06c51dad0f1aa3dcc6bbd374bcc57a49636a126c7d86f2d67abda2cc2",
         "type": "url",
         "url": "https://github.com/yt-dlp/yt-dlp/archive/master.tar.gz",
         "version": "2026.12.12"
